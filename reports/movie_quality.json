@@ -1,6 +1,6 @@
 {
   "category": "movie",
-  "generated_at": "2026-11-29T15:11:28.224289+00:00",
+  "generated_at": "2026-11-30T18:31:41.997894+00:00",
   "scope_note": "MovieRadar separates box-office, reservation, OTT ranking, and release-calendar evidence from broad entertainment feeds. Broad feeds require movie-specific URL, text, or entity evidence before they enter reports.",
   "summary": {
     "total_sources": 12,
@@ -17,20 +17,20 @@
     "reservation_ranking_events": 0,
     "box_office_events": 1,
     "ott_ranking_events": 0,
-    "release_calendar_events": 79,
-    "movie_signal_event_count": 80,
+    "release_calendar_events": 80,
+    "movie_signal_event_count": 81,
     "official_or_operational_event_count": 0,
     "news_proxy_event_count": 0,
-    "complete_canonical_key_count": 30,
-    "proxy_canonical_key_count": 50,
+    "complete_canonical_key_count": 32,
+    "proxy_canonical_key_count": 49,
     "missing_canonical_key_count": 0,
     "movie_id_present_count": 0,
-    "normalized_title_present_count": 80,
-    "release_year_present_count": 30,
+    "normalized_title_present_count": 81,
+    "release_year_present_count": 32,
     "rank_present_count": 0,
     "gross_present_count": 0,
-    "platform_present_count": 76,
-    "event_required_field_gap_count": 53,
+    "platform_present_count": 77,
+    "event_required_field_gap_count": 52,
     "tracked_source_gap_count": 1,
     "missing_event_model_count": 2,
     "source_backlog_candidate_count": 4,
@@ -52,7 +52,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 101,
+      "article_count": 104,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -76,7 +76,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 66,
+      "article_count": 72,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -100,7 +100,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 89,
+      "article_count": 95,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -124,7 +124,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 44,
+      "article_count": 45,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -148,7 +148,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 47,
+      "article_count": 49,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -173,7 +173,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 77,
+      "article_count": 83,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -198,13 +198,14 @@
       "event_model": "release_calendar",
       "freshness_sla_days": 14.0,
       "status": "fresh",
-      "article_count": 79,
-      "event_count": 79,
-      "latest_event_at": "2026-11-29T15:00:20+00:00",
-      "age_days": 0.01,
-      "latest_title": "5 Things You Might’ve Missed on Netflix in November 2026",
-      "latest_url": "https://www.whats-on-netflix.com/news/best-underrated-netflix-movies-shows-november-2026",
+      "article_count": 80,
+      "event_count": 80,
+      "latest_event_at": "2026-11-30T15:50:44+00:00",
+      "age_days": 0.11,
+      "latest_title": "Jason Momoa and Andy Samberg’s Action-Comedy ‘Protecting Jared’ Targets a Spring 2027 Release",
+      "latest_url": "https://www.whats-on-netflix.com/news/andy-samberg-jason-momoa-protecting-jared-netflix",
       "latest_source_signal": [
+        "movie_text_context",
         "ott_release",
         "ott_release_context",
         "release_calendar"
@@ -277,7 +278,7 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-11-29T15:11:22.130121+00:00",
+      "latest_event_at": "2026-11-30T18:31:36.059719+00:00",
       "age_days": 0.0,
       "latest_title": "Home - Box Office Mojo",
       "latest_url": "https://www.boxofficemojo.com/",
@@ -349,7 +350,7 @@
       "title": "Home - Box Office Mojo",
       "url": "https://www.boxofficemojo.com/",
       "source_url": "https://www.boxofficemojo.com/",
-      "event_at": "2026-11-29T15:11:22.130121+00:00",
+      "event_at": "2026-11-30T18:31:36.059719+00:00",
       "movie_id": "",
       "normalized_title": "Home - Box Office Mojo",
       "release_year": "2026",
@@ -391,7 +392,7 @@
       ],
       "canonical_key": "movie:home-box-office-mojo:2026:us",
       "canonical_key_status": "complete",
-      "event_key": "box_office:907d712300a5:20261129",
+      "event_key": "box_office:907d712300a5:20261130",
       "required_field_proxy": {
         "movie_id": false,
         "rank": false,
@@ -403,6 +404,184 @@
         "rank",
         "gross"
       ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Jason Momoa and Andy Samberg’s Action-Comedy ‘Protecting Jared’ Targets a Spring 2027 Release",
+      "url": "https://www.whats-on-netflix.com/news/andy-samberg-jason-momoa-protecting-jared-netflix",
+      "source_url": "https://www.whats-on-netflix.com/news/andy-samberg-jason-momoa-protecting-jared-netflix",
+      "event_at": "2026-11-30T15:50:44+00:00",
+      "movie_id": "",
+      "normalized_title": "Jason Momoa and Andy Samberg’s Action-Comedy ‘Protecting Jared’ Targets a Spring 2027 Release",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [
+        "director"
+      ],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix",
+        "release"
+      ],
+      "platform": [
+        "netflix",
+        "release"
+      ],
+      "film_general": [
+        "movie",
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:jason-momoa-and-andy-samberg-s-action-comedy-protecting-jared-targets-a-spring-2027-release:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:5c4349000589:20261130",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Spike’: How a Viral Meme Site Made Lithuania’s First Netflix Global Top 10 Cartoon",
+      "url": "https://www.whats-on-netflix.com/news/bored-panda-netflix-top-10-kids-hit-spike",
+      "source_url": "https://www.whats-on-netflix.com/news/bored-panda-netflix-top-10-kids-hit-spike",
+      "event_at": "2026-11-30T10:40:49+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Spike’: How a Viral Meme Site Made Lithuania’s First Netflix Global Top 10 Cartoon",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "show"
+      ],
+      "film_general": [
+        "top",
+        "first"
+      ],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:b80a481605b1",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:36cf02d712f9:20261130",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "What’s Leaving Netflix UK in December 2026",
+      "url": "https://www.whats-on-netflix.com/news/movies-tv-shows-leaving-netflix-uk-december-2026",
+      "source_url": "https://www.whats-on-netflix.com/news/movies-tv-shows-leaving-netflix-uk-december-2026",
+      "event_at": "2026-11-30T09:54:10+00:00",
+      "movie_id": "",
+      "normalized_title": "What’s Leaving Netflix UK in December 2026",
+      "release_year": "2026",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "shows"
+      ],
+      "film_general": [
+        "movies"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:what-s-leaving-netflix-uk-in-december-2026:2026:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:ad4684128164:20261130",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
     },
     {
       "source": "What's on Netflix",
@@ -5017,126 +5196,6 @@
         "source_url": true
       },
       "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Netflix Series ‘How to Kill Your Family’ Filming Moves to Spain: Anya Taylor-Joy Spotted in Barcelona",
-      "url": "https://www.whats-on-netflix.com/news/netflix-series-how-to-kill-your-family-filming-moves-to-spain-anya-taylor-joy-spotted-in-barcelona",
-      "source_url": "https://www.whats-on-netflix.com/news/netflix-series-how-to-kill-your-family-filming-moves-to-spain-anya-taylor-joy-spotted-in-barcelona",
-      "event_at": "2026-11-16T15:08:31+00:00",
-      "movie_id": "",
-      "normalized_title": "Netflix Series ‘How to Kill Your Family’ Filming Moves to Spain: Anya Taylor-Joy Spotted in Barcelona",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix",
-        "series",
-        "show"
-      ],
-      "film_general": [
-        "new"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:30fd538dcc93",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:8d4ef4060b32:20261116",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Netflix Testing Running Trailers for Its Own Titles Before Episodes (Again)",
-      "url": "https://www.whats-on-netflix.com/news/netflix-testing-running-trailers-for-its-own-shows-before-episodes-again",
-      "source_url": "https://www.whats-on-netflix.com/news/netflix-testing-running-trailers-for-its-own-shows-before-episodes-again",
-      "event_at": "2026-11-16T00:07:26+00:00",
-      "movie_id": "",
-      "normalized_title": "Netflix Testing Running Trailers for Its Own Titles Before Episodes (Again)",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "new"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:2158373459c4",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:5e717b9cc73b:20261116",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
     }
   ],
   "daily_review_items": [
@@ -5151,6 +5210,23 @@
         "rank",
         "gross"
       ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘Spike’: How a Viral Meme Site Made Lithuania’s First Netflix Global Top 10 Cartoon",
+      "canonical_key": "movie_source:what-s-on-netflix:b80a481605b1",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘Spike’: How a Viral Meme Site Made Lithuania’s First Netflix Global Top 10 Cartoon",
+      "canonical_key_status": "source_proxy"
     },
     {
       "reason": "missing_required_fields",
@@ -5549,23 +5625,6 @@
       "source": "What's on Netflix",
       "title": "David Fincher Says Netflix’s ‘Cliff Booth’ Movie Didn’t Cost $200 Million: “I Wish We Had 200”",
       "canonical_key": "movie_source:what-s-on-netflix:485a55cf64f6",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "David Fincher Says Netflix’s ‘Cliff Booth’ Movie Didn’t Cost $200 Million: “I Wish We Had 200”",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Why ‘Mindhunter’ Season 3 Never Happened: David Fincher Reveals What Netflix Asked For",
-      "canonical_key": "movie_source:what-s-on-netflix:c6c4b73c604e",
       "required_field_gaps": [
         "release_year"
       ]
