@@ -1,6 +1,6 @@
 {
   "category": "movie",
-  "generated_at": "2026-12-02T01:23:54.842701+00:00",
+  "generated_at": "2026-12-03T06:23:17.999786+00:00",
   "scope_note": "MovieRadar separates box-office, reservation, OTT ranking, and release-calendar evidence from broad entertainment feeds. Broad feeds require movie-specific URL, text, or entity evidence before they enter reports.",
   "summary": {
     "total_sources": 12,
@@ -17,19 +17,19 @@
     "reservation_ranking_events": 0,
     "box_office_events": 1,
     "ott_ranking_events": 0,
-    "release_calendar_events": 84,
-    "movie_signal_event_count": 85,
+    "release_calendar_events": 85,
+    "movie_signal_event_count": 86,
     "official_or_operational_event_count": 0,
     "news_proxy_event_count": 0,
-    "complete_canonical_key_count": 39,
+    "complete_canonical_key_count": 40,
     "proxy_canonical_key_count": 46,
     "missing_canonical_key_count": 0,
     "movie_id_present_count": 0,
-    "normalized_title_present_count": 85,
-    "release_year_present_count": 39,
+    "normalized_title_present_count": 86,
+    "release_year_present_count": 40,
     "rank_present_count": 0,
     "gross_present_count": 0,
-    "platform_present_count": 81,
+    "platform_present_count": 80,
     "event_required_field_gap_count": 49,
     "tracked_source_gap_count": 1,
     "missing_event_model_count": 2,
@@ -52,7 +52,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 105,
+      "article_count": 103,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -76,7 +76,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 69,
+      "article_count": 71,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -100,7 +100,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 95,
+      "article_count": 92,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -124,7 +124,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 42,
+      "article_count": 43,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -173,7 +173,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 78,
+      "article_count": 81,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -198,14 +198,15 @@
       "event_model": "release_calendar",
       "freshness_sla_days": 14.0,
       "status": "fresh",
-      "article_count": 84,
-      "event_count": 84,
-      "latest_event_at": "2026-12-01T19:52:49+00:00",
-      "age_days": 0.23,
-      "latest_title": "What New Netflix Shows and Movies are Filming in Early 2027?",
-      "latest_url": "https://www.whats-on-netflix.com/news/what-new-netflix-shows-and-movies-are-filming-in-early-2027",
+      "article_count": 85,
+      "event_count": 85,
+      "latest_event_at": "2026-12-02T18:29:12+00:00",
+      "age_days": 0.5,
+      "latest_title": "‘Fauda’ Isn’t Getting a Season 6, But Doron’s Story Isn’t Over: Movie Set to Film in 2027",
+      "latest_url": "https://www.whats-on-netflix.com/news/fauda-season-6-netflix-renewal-status-movie-filming-2027",
       "latest_source_signal": [
         "movie_text_context",
+        "movie_url_context",
         "ott_release",
         "ott_release_context",
         "release_calendar"
@@ -227,7 +228,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 13,
+      "article_count": 12,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -278,7 +279,7 @@
       "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-02T01:23:51.080852+00:00",
+      "latest_event_at": "2026-12-03T06:23:13.210739+00:00",
       "age_days": 0.0,
       "latest_title": "Home - Box Office Mojo",
       "latest_url": "https://www.boxofficemojo.com/",
@@ -350,7 +351,7 @@
       "title": "Home - Box Office Mojo",
       "url": "https://www.boxofficemojo.com/",
       "source_url": "https://www.boxofficemojo.com/",
-      "event_at": "2026-12-02T01:23:51.080852+00:00",
+      "event_at": "2026-12-03T06:23:13.210739+00:00",
       "movie_id": "",
       "normalized_title": "Home - Box Office Mojo",
       "release_year": "2026",
@@ -392,7 +393,7 @@
       ],
       "canonical_key": "movie:home-box-office-mojo:2026:us",
       "canonical_key_status": "complete",
-      "event_key": "box_office:907d712300a5:20261202",
+      "event_key": "box_office:907d712300a5:20261203",
       "required_field_proxy": {
         "movie_id": false,
         "rank": false,
@@ -404,6 +405,356 @@
         "rank",
         "gross"
       ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Fauda’ Isn’t Getting a Season 6, But Doron’s Story Isn’t Over: Movie Set to Film in 2027",
+      "url": "https://www.whats-on-netflix.com/news/fauda-season-6-netflix-renewal-status-movie-filming-2027",
+      "source_url": "https://www.whats-on-netflix.com/news/fauda-season-6-netflix-renewal-status-movie-filming-2027",
+      "event_at": "2026-12-02T18:29:12+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Fauda’ Isn’t Getting a Season 6, But Doron’s Story Isn’t Over: Movie Set to Film in 2027",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [],
+      "platform": [],
+      "film_general": [
+        "film",
+        "movie",
+        "story"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "movie_url_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:fauda-isn-t-getting-a-season-6-but-doron-s-story-isn-t-over-movie-set-to-film-in-2027:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:5d35f5e2d867:20261202",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘In A Holidaze’ Creator on Adding More Time Loops, Rob Lowe’s Benny and the Real Diner That Looks Like a Set",
+      "url": "https://www.whats-on-netflix.com/interviews/in-a-holidaze-director-tiffany-paulsen-interview",
+      "source_url": "https://www.whats-on-netflix.com/interviews/in-a-holidaze-director-tiffany-paulsen-interview",
+      "event_at": "2026-12-02T17:34:41+00:00",
+      "movie_id": "",
+      "normalized_title": "‘In A Holidaze’ Creator on Adding More Time Loops, Rob Lowe’s Benny and the Real Diner That Looks Like a Set",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "",
+      "release_date": "",
+      "box_office": [],
+      "director": [
+        "director"
+      ],
+      "actor": [],
+      "award": [],
+      "studio": [],
+      "platform": [],
+      "film_general": [
+        "time",
+        "two"
+      ],
+      "source_signal": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:c20fc4ffc64c",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:efef55ccdd02:20261202",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Currency Reform’ SBS K-Drama Eyes November 2027 Release",
+      "url": "https://www.whats-on-netflix.com/news/k-dramas/currency-reform-netflix-2027-release-date",
+      "source_url": "https://www.whats-on-netflix.com/news/k-dramas/currency-reform-netflix-2027-release-date",
+      "event_at": "2026-12-02T17:03:48+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Currency Reform’ SBS K-Drama Eyes November 2027 Release",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "premiere",
+      "rank": null,
+      "gross": null,
+      "platform_name": "release",
+      "release_date": "",
+      "box_office": [
+        "premiere"
+      ],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "release"
+      ],
+      "platform": [
+        "release",
+        "premiere"
+      ],
+      "film_general": [],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:currency-reform-sbs-k-drama-eyes-november-2027-release:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:33ec619218ba:20261202",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘The One Piece’ Reveals Netflix Release Date & Full English Voice Cast",
+      "url": "https://www.whats-on-netflix.com/news/anime/the-one-piece-trailer-english-dub-cast",
+      "source_url": "https://www.whats-on-netflix.com/news/anime/the-one-piece-trailer-english-dub-cast",
+      "event_at": "2026-12-02T15:34:22+00:00",
+      "movie_id": "",
+      "normalized_title": "‘The One Piece’ Reveals Netflix Release Date & Full English Voice Cast",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "trailer",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [
+        "trailer"
+      ],
+      "director": [],
+      "actor": [
+        "cast"
+      ],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix",
+        "release",
+        "studio"
+      ],
+      "platform": [
+        "netflix",
+        "release"
+      ],
+      "film_general": [
+        "one",
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:ab571309678d",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:2e9ad8aa1451:20261202",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "CBeebies Is Now on Netflix: Every Show Added in the UK, US and Australia",
+      "url": "https://www.whats-on-netflix.com/whats-new/cbeebies-on-netflix-full-list-of-shows",
+      "source_url": "https://www.whats-on-netflix.com/whats-new/cbeebies-on-netflix-full-list-of-shows",
+      "event_at": "2026-12-02T13:47:49+00:00",
+      "movie_id": "",
+      "normalized_title": "CBeebies Is Now on Netflix: Every Show Added in the UK, US and Australia",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "show"
+      ],
+      "film_general": [
+        "today",
+        "now",
+        "here"
+      ],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:34cab503e5ea",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:5b554689b2d8:20261202",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘The Good Boss’ Review: Luca Zingaretti Shines in Netflix’s Sharp Automotive Satire",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/the-good-boss-review",
+      "source_url": "https://www.whats-on-netflix.com/what-to-watch/the-good-boss-review",
+      "event_at": "2026-12-02T12:40:16+00:00",
+      "movie_id": "",
+      "normalized_title": "‘The Good Boss’ Review: Luca Zingaretti Shines in Netflix’s Sharp Automotive Satire",
+      "release_year": "2021",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "film",
+        "review"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:the-good-boss-review-luca-zingaretti-shines-in-netflix-s-sharp-automotive-satire:2021:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:4802dfda025b:20261202",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
     },
     {
       "source": "What's on Netflix",
@@ -5139,305 +5490,6 @@
         "source_url": true
       },
       "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Joe Thomas and James Buckley Tease ‘The Inbetweeners 3’ Following Seven-Week Filming Schedule",
-      "url": "https://www.whats-on-netflix.com/news/the-inbetweeners-3-netflix-release-date-filming-details",
-      "source_url": "https://www.whats-on-netflix.com/news/the-inbetweeners-3-netflix-release-date-filming-details",
-      "event_at": "2026-11-18T17:24:31+00:00",
-      "movie_id": "",
-      "normalized_title": "Joe Thomas and James Buckley Tease ‘The Inbetweeners 3’ Following Seven-Week Filming Schedule",
-      "release_year": "2027",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix",
-        "production",
-        "release"
-      ],
-      "platform": [
-        "netflix",
-        "release"
-      ],
-      "film_general": [
-        "movie",
-        "new"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:joe-thomas-and-james-buckley-tease-the-inbetweeners-3-following-seven-week-filming-schedule:2027:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:4abb6594fade:20261118",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Upcoming K-Drama ‘Gift’ Brings Supernatural Baseball to Netflix in December 2026",
-      "url": "https://www.whats-on-netflix.com/news/k-dramas/gift-k-drama-netflix-december-2026-release-date",
-      "source_url": "https://www.whats-on-netflix.com/news/k-dramas/gift-k-drama-netflix-december-2026-release-date",
-      "event_at": "2026-11-18T16:57:21+00:00",
-      "movie_id": "",
-      "normalized_title": "Upcoming K-Drama ‘Gift’ Brings Supernatural Baseball to Netflix in December 2026",
-      "release_year": "2026",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "new",
-        "this"
-      ],
-      "source_signal": [
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:upcoming-k-drama-gift-brings-supernatural-baseball-to-netflix-in-december-2026:2026:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:2bd08967e279:20261118",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘Guarding Stars’ Soundtrack: Ava Max’s New Single ‘Blockbuster’ and Every Song in Netflix’s Christmas Rom-Com",
-      "url": "https://www.whats-on-netflix.com/news/soundtracks/guarding-stars-soundtrack-list",
-      "source_url": "https://www.whats-on-netflix.com/news/soundtracks/guarding-stars-soundtrack-list",
-      "event_at": "2026-11-18T16:38:38+00:00",
-      "movie_id": "",
-      "normalized_title": "‘Guarding Stars’ Soundtrack: Ava Max’s New Single ‘Blockbuster’ and Every Song in Netflix’s Christmas Rom-Com",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "blockbuster",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [
-        "blockbuster"
-      ],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix",
-        "max"
-      ],
-      "film_general": [
-        "movie",
-        "score",
-        "new"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:092a107fd5ab",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:d42ca4720927:20261118",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘Guarding Stars’ Team on Book Changes In Netflix Film and Its Hidden ‘Virgin River’ Links",
-      "url": "https://www.whats-on-netflix.com/news/guarding-stars-writers-on-book-changes-in-netflix-film-and-its-hidden-virgin-river-links",
-      "source_url": "https://www.whats-on-netflix.com/news/guarding-stars-writers-on-book-changes-in-netflix-film-and-its-hidden-virgin-river-links",
-      "event_at": "2026-11-18T14:30:06+00:00",
-      "movie_id": "",
-      "normalized_title": "‘Guarding Stars’ Team on Book Changes In Netflix Film and Its Hidden ‘Virgin River’ Links",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "film"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "movie_url_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:be18f19e1837",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:d927f8fd9e06:20261118",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘KPop Demon Hunters’ Lands in Netflix Minigolf With HUNTR/X Courses and New Avatars",
-      "url": "https://www.whats-on-netflix.com/news/netflix-games/kpop-demon-hunters-jet-playable-level-netflix-minigolf",
-      "source_url": "https://www.whats-on-netflix.com/news/netflix-games/kpop-demon-hunters-jet-playable-level-netflix-minigolf",
-      "event_at": "2026-11-18T10:37:26+00:00",
-      "movie_id": "",
-      "normalized_title": "‘KPop Demon Hunters’ Lands in Netflix Minigolf With HUNTR/X Courses and New Avatars",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "new"
-      ],
-      "source_signal": [
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:bb95dc74d3e7",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:b4152aae437a:20261118",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
     }
   ],
   "daily_review_items": [
@@ -5452,6 +5504,57 @@
         "rank",
         "gross"
       ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘In A Holidaze’ Creator on Adding More Time Loops, Rob Lowe’s Benny and the Real Diner That Looks Like a Set",
+      "canonical_key": "movie_source:what-s-on-netflix:c20fc4ffc64c",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘In A Holidaze’ Creator on Adding More Time Loops, Rob Lowe’s Benny and the Real Diner That Looks Like a Set",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘The One Piece’ Reveals Netflix Release Date & Full English Voice Cast",
+      "canonical_key": "movie_source:what-s-on-netflix:ab571309678d",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘The One Piece’ Reveals Netflix Release Date & Full English Voice Cast",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "CBeebies Is Now on Netflix: Every Show Added in the UK, US and Australia",
+      "canonical_key": "movie_source:what-s-on-netflix:34cab503e5ea",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "CBeebies Is Now on Netflix: Every Show Added in the UK, US and Australia",
+      "canonical_key_status": "source_proxy"
     },
     {
       "reason": "missing_required_fields",
@@ -5816,57 +5919,6 @@
       "source": "What's on Netflix",
       "title": "BBC and Netflix Team Up to Bring CBeebies to Netflix Worldwide Starting With New Hub in UK",
       "canonical_key": "movie_source:what-s-on-netflix:4ec9169cbe46",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "BBC and Netflix Team Up to Bring CBeebies to Netflix Worldwide Starting With New Hub in UK",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Guillermo del Toro Spent 50 Years Planning His Netflix ‘Frankenstein’ Epic: “I’m Happy It Didn’t Happen Back Then”",
-      "canonical_key": "movie_source:what-s-on-netflix:cdd266010c3c",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Guillermo del Toro Spent 50 Years Planning His Netflix ‘Frankenstein’ Epic: “I’m Happy It Didn’t Happen Back Then”",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘Elite Force’ Renewed at Netflix for Season 2: Filming Begins on French Action Hit",
-      "canonical_key": "movie_source:what-s-on-netflix:adc11f13a201",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘Elite Force’ Renewed at Netflix for Season 2: Filming Begins on French Action Hit",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘The Further Mis-Adventures of Cliff Booth’ European Premiere: Ted Sarandos Calls David Fincher “Our Greatest Living Director”",
-      "canonical_key": "movie_source:what-s-on-netflix:c4e99b359b68",
       "required_field_gaps": [
         "release_year"
       ]
