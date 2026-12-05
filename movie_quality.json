@@ -1,13 +1,13 @@
 {
   "category": "movie",
-  "generated_at": "2026-12-04T14:24:25.458905+00:00",
+  "generated_at": "2026-12-05T15:17:27.099967+00:00",
   "scope_note": "MovieRadar separates box-office, reservation, OTT ranking, and release-calendar evidence from broad entertainment feeds. Broad feeds require movie-specific URL, text, or entity evidence before they enter reports.",
   "summary": {
     "total_sources": 12,
     "enabled_sources": 10,
     "tracked_sources": 3,
-    "fresh_sources": 2,
-    "stale_sources": 0,
+    "fresh_sources": 1,
+    "stale_sources": 1,
     "missing_sources": 1,
     "missing_event_sources": 0,
     "unknown_event_date_sources": 0,
@@ -21,17 +21,17 @@
     "movie_signal_event_count": 82,
     "official_or_operational_event_count": 0,
     "news_proxy_event_count": 0,
-    "complete_canonical_key_count": 43,
-    "proxy_canonical_key_count": 39,
+    "complete_canonical_key_count": 41,
+    "proxy_canonical_key_count": 41,
     "missing_canonical_key_count": 0,
     "movie_id_present_count": 0,
     "normalized_title_present_count": 82,
-    "release_year_present_count": 43,
+    "release_year_present_count": 41,
     "rank_present_count": 0,
     "gross_present_count": 0,
     "platform_present_count": 76,
-    "event_required_field_gap_count": 42,
-    "tracked_source_gap_count": 1,
+    "event_required_field_gap_count": 44,
+    "tracked_source_gap_count": 2,
     "missing_event_model_count": 2,
     "source_backlog_candidate_count": 4,
     "daily_review_item_count": 50
@@ -52,7 +52,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 98,
+      "article_count": 93,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -100,7 +100,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 80,
+      "article_count": 75,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -124,7 +124,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 47,
+      "article_count": 49,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -148,7 +148,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 45,
+      "article_count": 47,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -173,7 +173,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 82,
+      "article_count": 83,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -200,12 +200,11 @@
       "status": "fresh",
       "article_count": 81,
       "event_count": 81,
-      "latest_event_at": "2026-12-04T14:22:15+00:00",
-      "age_days": 0.0,
-      "latest_title": "Jamie Dornan Plays Identical Twins in First Trailer for Netflix Series ‘The Twin’",
-      "latest_url": "https://www.whats-on-netflix.com/news/jamie-dornan-plays-identical-twins-in-first-trailer-for-netflix-series-the-twin",
+      "latest_event_at": "2026-12-04T22:07:26+00:00",
+      "age_days": 0.72,
+      "latest_title": "5 Biggest Changes Netflix’s ‘Pride and Prejudice’ Makes to Jane Austen’s Novel",
+      "latest_url": "https://www.whats-on-netflix.com/news/netflix-pride-and-prejudice-biggest-changes-from-book",
       "latest_source_signal": [
-        "movie_text_context",
         "ott_release",
         "ott_release_context",
         "release_calendar"
@@ -227,7 +226,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 12,
+      "article_count": 13,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -275,11 +274,11 @@
       "tracked": true,
       "event_model": "box_office",
       "freshness_sla_days": 1.0,
-      "status": "fresh",
+      "status": "stale",
       "article_count": 1,
       "event_count": 1,
       "latest_event_at": "2026-12-04T14:24:21.667406+00:00",
-      "age_days": 0.0,
+      "age_days": 1.04,
       "latest_title": "Home - Box Office Mojo",
       "latest_url": "https://www.boxofficemojo.com/",
       "latest_source_signal": [
@@ -336,6 +335,241 @@
     }
   ],
   "events": [
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "5 Biggest Changes Netflix’s ‘Pride and Prejudice’ Makes to Jane Austen’s Novel",
+      "url": "https://www.whats-on-netflix.com/news/netflix-pride-and-prejudice-biggest-changes-from-book",
+      "source_url": "https://www.whats-on-netflix.com/news/netflix-pride-and-prejudice-biggest-changes-from-book",
+      "event_at": "2026-12-04T22:07:26+00:00",
+      "movie_id": "",
+      "normalized_title": "5 Biggest Changes Netflix’s ‘Pride and Prejudice’ Makes to Jane Austen’s Novel",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "new"
+      ],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:86dbfd32e1a2",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:e22ad93fc22f:20261204",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "How Netflix’s ‘Steps’ Put a Giant Spider Mech in a Cinderella Story",
+      "url": "https://www.whats-on-netflix.com/interviews/how-netflixs-steps-put-a-giant-spider-mech-in-a-cinderella-story",
+      "source_url": "https://www.whats-on-netflix.com/interviews/how-netflixs-steps-put-a-giant-spider-mech-in-a-cinderella-story",
+      "event_at": "2026-12-04T16:57:55+00:00",
+      "movie_id": "",
+      "normalized_title": "How Netflix’s ‘Steps’ Put a Giant Spider Mech in a Cinderella Story",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [
+        "director"
+      ],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "film",
+        "story",
+        "best"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:e768fecee5fd",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:11172c0ca92e:20261204",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Why Netflix’s FTX Drama ‘The Altruists’ Was Shot Like a Love Story – and a Horror Movie",
+      "url": "https://www.whats-on-netflix.com/interviews/the-altruists-craig-wrobleski-interview-netflix",
+      "source_url": "https://www.whats-on-netflix.com/interviews/the-altruists-craig-wrobleski-interview-netflix",
+      "event_at": "2026-12-04T15:36:52+00:00",
+      "movie_id": "",
+      "normalized_title": "Why Netflix’s FTX Drama ‘The Altruists’ Was Shot Like a Love Story – and a Horror Movie",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "movie",
+        "story",
+        "two"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:c9ef73371290",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:c8f62515fe58:20261204",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Cinematographer Gris Jordana Details the “Visceral” Old-School 35mm Look of Netflix’s ‘La Bola Negra’",
+      "url": "https://www.whats-on-netflix.com/interviews/la-bola-negra-netflix-gris-jordana-interview",
+      "source_url": "https://www.whats-on-netflix.com/interviews/la-bola-negra-netflix-gris-jordana-interview",
+      "event_at": "2026-12-04T15:05:22+00:00",
+      "movie_id": "",
+      "normalized_title": "Cinematographer Gris Jordana Details the “Visceral” Old-School 35mm Look of Netflix’s ‘La Bola Negra’",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "film"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:94f1cf6f2615",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:332f81f860e6:20261204",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
     {
       "source": "Box Office Mojo",
       "source_type": "javascript",
@@ -5000,251 +5234,77 @@
         "source_url": true
       },
       "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Netflix Slates 17 New Documentaries for December 2026: See the Full List",
-      "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026",
-      "source_url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-on-netflix-december-2026",
-      "event_at": "2026-11-20T17:35:27+00:00",
-      "movie_id": "",
-      "normalized_title": "Netflix Slates 17 New Documentaries for December 2026: See the Full List",
-      "release_year": "2026",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "films",
-        "see",
-        "new"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:netflix-slates-17-new-documentaries-for-december-2026-see-the-full-list:2026:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:e68615721c0a:20261120",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘Steps’ Ending Explained: Why Cinderella Rewrites Her Own Fairy Tale",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/steps-ending-explained-why-cinderella-rewrote-her-own-fairy-tale-history",
-      "source_url": "https://www.whats-on-netflix.com/what-to-watch/steps-ending-explained-why-cinderella-rewrote-her-own-fairy-tale-history",
-      "event_at": "2026-11-20T15:52:10+00:00",
-      "movie_id": "",
-      "normalized_title": "‘Steps’ Ending Explained: Why Cinderella Rewrites Her Own Fairy Tale",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "film",
-        "time",
-        "new"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:473c54f8de37",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:144ac55b1dc9:20261120",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘Mission: Cross 2’ Sets December 2026 Netflix Release After Delay",
-      "url": "https://www.whats-on-netflix.com/news/k-dramas/mission-cross-2-december-2026-netflix-release-date",
-      "source_url": "https://www.whats-on-netflix.com/news/k-dramas/mission-cross-2-december-2026-netflix-release-date",
-      "event_at": "2026-11-20T15:12:49+00:00",
-      "movie_id": "",
-      "normalized_title": "‘Mission: Cross 2’ Sets December 2026 Netflix Release After Delay",
-      "release_year": "2026",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [
-        "cast"
-      ],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix",
-        "release"
-      ],
-      "platform": [
-        "netflix",
-        "release"
-      ],
-      "film_general": [
-        "new"
-      ],
-      "source_signal": [
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:mission-cross-2-sets-december-2026-netflix-release-after-delay:2026:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:cdcdfe27a6b5:20261120",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Alyce Tzue and John Ripa on Netflix’s ‘Steps’ and Seeing Cinderella’s Story Through New Eyes",
-      "url": "https://www.whats-on-netflix.com/interviews/steps-netflix-movie-streaming-directors-interview",
-      "source_url": "https://www.whats-on-netflix.com/interviews/steps-netflix-movie-streaming-directors-interview",
-      "event_at": "2026-11-20T15:07:42+00:00",
-      "movie_id": "",
-      "normalized_title": "Alyce Tzue and John Ripa on Netflix’s ‘Steps’ and Seeing Cinderella’s Story Through New Eyes",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix",
-        "production",
-        "release"
-      ],
-      "platform": [
-        "netflix",
-        "release"
-      ],
-      "film_general": [
-        "seeing",
-        "story",
-        "new",
-        "first"
-      ],
-      "source_signal": [
-        "movie_url_context",
-        "ott_release",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:58b83e648f05",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:3ba515dbc847:20261120",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
     }
   ],
   "daily_review_items": [
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "5 Biggest Changes Netflix’s ‘Pride and Prejudice’ Makes to Jane Austen’s Novel",
+      "canonical_key": "movie_source:what-s-on-netflix:86dbfd32e1a2",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "5 Biggest Changes Netflix’s ‘Pride and Prejudice’ Makes to Jane Austen’s Novel",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "How Netflix’s ‘Steps’ Put a Giant Spider Mech in a Cinderella Story",
+      "canonical_key": "movie_source:what-s-on-netflix:e768fecee5fd",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "How Netflix’s ‘Steps’ Put a Giant Spider Mech in a Cinderella Story",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Why Netflix’s FTX Drama ‘The Altruists’ Was Shot Like a Love Story – and a Horror Movie",
+      "canonical_key": "movie_source:what-s-on-netflix:c9ef73371290",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Why Netflix’s FTX Drama ‘The Altruists’ Was Shot Like a Love Story – and a Horror Movie",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Cinematographer Gris Jordana Details the “Visceral” Old-School 35mm Look of Netflix’s ‘La Bola Negra’",
+      "canonical_key": "movie_source:what-s-on-netflix:94f1cf6f2615",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Cinematographer Gris Jordana Details the “Visceral” Old-School 35mm Look of Netflix’s ‘La Bola Negra’",
+      "canonical_key_status": "source_proxy"
+    },
     {
       "reason": "missing_required_fields",
       "event_model": "box_office",
@@ -5603,74 +5663,6 @@
       "source": "What's on Netflix",
       "title": "Every Board Game Adaptation In The Works at Netflix",
       "canonical_key": "movie_source:what-s-on-netflix:c776ac962842",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Every Board Game Adaptation In The Works at Netflix",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Where Was ‘The Hunting Wives’ Seasons 1-2 Filmed? Complete Filming Locations Guide",
-      "canonical_key": "movie_source:what-s-on-netflix:a48b41d6b15f",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Where Was ‘The Hunting Wives’ Seasons 1-2 Filmed? Complete Filming Locations Guide",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Netflix’s First Pakistani Original ‘All The Love Our Hearts Carry’ Sets December Premiere, But Won’t Stream in India",
-      "canonical_key": "movie_source:what-s-on-netflix:4e12a9a4f385",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Netflix’s First Pakistani Original ‘All The Love Our Hearts Carry’ Sets December Premiere, But Won’t Stream in India",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘The Hunting Wives’ Season 2 Director Melanie Mayron on Sophie and Margo’s Story, Intimacy, & More",
-      "canonical_key": "movie_source:what-s-on-netflix:36910e5793cf",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘The Hunting Wives’ Season 2 Director Melanie Mayron on Sophie and Margo’s Story, Intimacy, & More",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Netflix Lands International Rights to Lee Do Hyun’s Crime K-Drama ‘The Man Called H’",
-      "canonical_key": "movie_source:what-s-on-netflix:f800ef6e2b69",
       "required_field_gaps": [
         "release_year"
       ]
