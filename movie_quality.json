@@ -1,6 +1,6 @@
 {
   "category": "movie",
-  "generated_at": "2026-12-06T15:19:39.764686+00:00",
+  "generated_at": "2026-12-07T18:37:07.986800+00:00",
   "scope_note": "MovieRadar separates box-office, reservation, OTT ranking, and release-calendar evidence from broad entertainment feeds. Broad feeds require movie-specific URL, text, or entity evidence before they enter reports.",
   "summary": {
     "total_sources": 12,
@@ -17,19 +17,19 @@
     "reservation_ranking_events": 0,
     "box_office_events": 1,
     "ott_ranking_events": 0,
-    "release_calendar_events": 81,
-    "movie_signal_event_count": 82,
+    "release_calendar_events": 83,
+    "movie_signal_event_count": 84,
     "official_or_operational_event_count": 0,
     "news_proxy_event_count": 0,
-    "complete_canonical_key_count": 41,
+    "complete_canonical_key_count": 43,
     "proxy_canonical_key_count": 41,
     "missing_canonical_key_count": 0,
     "movie_id_present_count": 0,
-    "normalized_title_present_count": 82,
-    "release_year_present_count": 41,
+    "normalized_title_present_count": 84,
+    "release_year_present_count": 43,
     "rank_present_count": 0,
     "gross_present_count": 0,
-    "platform_present_count": 76,
+    "platform_present_count": 78,
     "event_required_field_gap_count": 44,
     "tracked_source_gap_count": 2,
     "missing_event_model_count": 2,
@@ -52,7 +52,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 87,
+      "article_count": 86,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -76,7 +76,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 64,
+      "article_count": 61,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -100,7 +100,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 79,
+      "article_count": 85,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -124,7 +124,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 45,
+      "article_count": 44,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -148,7 +148,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 45,
+      "article_count": 44,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -173,7 +173,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 87,
+      "article_count": 81,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -198,12 +198,12 @@
       "event_model": "release_calendar",
       "freshness_sla_days": 14.0,
       "status": "fresh",
-      "article_count": 81,
-      "event_count": 81,
-      "latest_event_at": "2026-12-05T21:01:22+00:00",
-      "age_days": 0.76,
-      "latest_title": "New Releases on Netflix This Week and Top 10 Movies & Series: December 5, 2026",
-      "latest_url": "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-5-2026",
+      "article_count": 83,
+      "event_count": 83,
+      "latest_event_at": "2026-12-07T18:20:01+00:00",
+      "age_days": 0.01,
+      "latest_title": "Netflix Lands 32 Golden Globe Nominations as ‘La Bola Negra’ and ‘Beef’ Lead 2027 List",
+      "latest_url": "https://www.whats-on-netflix.com/news/netflix-golden-globe-nominations-2027-list",
       "latest_source_signal": [
         "movie_text_context",
         "ott_release",
@@ -227,7 +227,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 13,
+      "article_count": 9,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -279,7 +279,7 @@
       "article_count": 1,
       "event_count": 1,
       "latest_event_at": "2026-12-04T14:24:21.667406+00:00",
-      "age_days": 2.04,
+      "age_days": 3.18,
       "latest_title": "Home - Box Office Mojo",
       "latest_url": "https://www.boxofficemojo.com/",
       "latest_source_signal": [
@@ -336,6 +336,480 @@
     }
   ],
   "events": [
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Netflix Lands 32 Golden Globe Nominations as ‘La Bola Negra’ and ‘Beef’ Lead 2027 List",
+      "url": "https://www.whats-on-netflix.com/news/netflix-golden-globe-nominations-2027-list",
+      "source_url": "https://www.whats-on-netflix.com/news/netflix-golden-globe-nominations-2027-list",
+      "event_at": "2026-12-07T18:20:01+00:00",
+      "movie_id": "",
+      "normalized_title": "Netflix Lands 32 Golden Globe Nominations as ‘La Bola Negra’ and ‘Beef’ Lead 2027 List",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [
+        "golden globe"
+      ],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "series"
+      ],
+      "film_general": [
+        "film",
+        "movies"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:netflix-lands-32-golden-globe-nominations-as-la-bola-negra-and-beef-lead-2027-list:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:3c2bd1392a75:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Steps’ Getting Animated Spin-off Short on Netflix in 2027 Following Movie’s Chart-Topping Run",
+      "url": "https://www.whats-on-netflix.com/news/steps-troll-troubles-netflix-release-date-2027",
+      "source_url": "https://www.whats-on-netflix.com/news/steps-troll-troubles-netflix-release-date-2027",
+      "event_at": "2026-12-07T17:00:14+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Steps’ Getting Animated Spin-off Short on Netflix in 2027 Following Movie’s Chart-Topping Run",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "movie",
+        "one"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:steps-getting-animated-spin-off-short-on-netflix-in-2027-following-movie-s-chart-topping-run:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:d4a19c77ae4e:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘The Eternaut’ Season 2 Confirms 2027 Filming Start Date But Its Release Is A Long Way Off",
+      "url": "https://www.whats-on-netflix.com/news/the-eternaut-season-2-filming-start-date-netflix",
+      "source_url": "https://www.whats-on-netflix.com/news/the-eternaut-season-2-filming-start-date-netflix",
+      "event_at": "2026-12-07T16:57:59+00:00",
+      "movie_id": "",
+      "normalized_title": "‘The Eternaut’ Season 2 Confirms 2027 Filming Start Date But Its Release Is A Long Way Off",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix",
+        "production",
+        "release"
+      ],
+      "platform": [
+        "netflix",
+        "release"
+      ],
+      "film_general": [
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:the-eternaut-season-2-confirms-2027-filming-start-date-but-its-release-is-a-long-way-off:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:bff9dd4e891b:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Gong Chil-seong’ Netflix K-Drama Casts Seo In Guk & Filming Begins March 2027",
+      "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-gong-chil-seong-seo-in-guk-cast",
+      "source_url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-gong-chil-seong-seo-in-guk-cast",
+      "event_at": "2026-12-07T16:24:38+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Gong Chil-seong’ Netflix K-Drama Casts Seo In Guk & Filming Begins March 2027",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [
+        "starring"
+      ],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:gong-chil-seong-netflix-k-drama-casts-seo-in-guk-filming-begins-march-2027:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:b2f9f384fd12:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Netflix Unveils First Look and Details for Last Skydance Animated Feature ‘Eddie and the Beanstalk’",
+      "url": "https://www.whats-on-netflix.com/news/eddie-and-the-beanstalk-netflix-release-date",
+      "source_url": "https://www.whats-on-netflix.com/news/eddie-and-the-beanstalk-netflix-release-date",
+      "event_at": "2026-12-07T16:00:31+00:00",
+      "movie_id": "",
+      "normalized_title": "Netflix Unveils First Look and Details for Last Skydance Animated Feature ‘Eddie and the Beanstalk’",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "first"
+      ],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:ba2b00a5859a",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:2eacfb05d939:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Movies and TV Shows Leaving Netflix UK in January 2027",
+      "url": "https://www.whats-on-netflix.com/leaving-soon/movies-and-tv-shows-leaving-netflix-uk-january-2027",
+      "source_url": "https://www.whats-on-netflix.com/leaving-soon/movies-and-tv-shows-leaving-netflix-uk-january-2027",
+      "event_at": "2026-12-07T10:48:45+00:00",
+      "movie_id": "",
+      "normalized_title": "Movies and TV Shows Leaving Netflix UK in January 2027",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "binge",
+        "shows"
+      ],
+      "film_general": [
+        "movies",
+        "now",
+        "this"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:movies-and-tv-shows-leaving-netflix-uk-in-january-2027:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:c3323d9c4acc:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Roald Dahl’s ‘Tales of the Unexpected’ Series with Nicola Coughlan Officially Wraps Filming for Netflix",
+      "url": "https://www.whats-on-netflix.com/news/tales-of-the-unexpected-netflix-wrap-filming",
+      "source_url": "https://www.whats-on-netflix.com/news/tales-of-the-unexpected-netflix-wrap-filming",
+      "event_at": "2026-12-07T10:11:44+00:00",
+      "movie_id": "",
+      "normalized_title": "Roald Dahl’s ‘Tales of the Unexpected’ Series with Nicola Coughlan Officially Wraps Filming for Netflix",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [
+        "cast"
+      ],
+      "award": [],
+      "studio": [
+        "netflix",
+        "production"
+      ],
+      "platform": [
+        "netflix",
+        "series"
+      ],
+      "film_general": [
+        "just"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:8d623c73c354",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:1497d0c609e5:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘The Countess of Monte Cristo’: Netflix Release Date, Cast & Everything We Know About the French Revenge Drama",
+      "url": "https://www.whats-on-netflix.com/news/the-countess-of-monte-cristo-netflix-everything-we-know",
+      "source_url": "https://www.whats-on-netflix.com/news/the-countess-of-monte-cristo-netflix-everything-we-know",
+      "event_at": "2026-12-07T09:21:37+00:00",
+      "movie_id": "",
+      "normalized_title": "‘The Countess of Monte Cristo’: Netflix Release Date, Cast & Everything We Know About the French Revenge Drama",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [
+        "cast"
+      ],
+      "award": [],
+      "studio": [
+        "netflix",
+        "release"
+      ],
+      "platform": [
+        "netflix",
+        "release"
+      ],
+      "film_general": [],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:b5e453555fd7",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:17ea549a7b9f:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
     {
       "source": "What's on Netflix",
       "source_type": "rss",
@@ -4872,374 +5346,60 @@
       "required_field_gaps": [
         "release_year"
       ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "David Fincher Says Netflix’s ‘Cliff Booth’ Movie Didn’t Cost $200 Million: “I Wish We Had 200”",
-      "url": "https://www.whats-on-netflix.com/news/david-fincher-says-netflixs-cliff-booth-movie-didnt-cost-200-million-i-wish-we-had-200",
-      "source_url": "https://www.whats-on-netflix.com/news/david-fincher-says-netflixs-cliff-booth-movie-didnt-cost-200-million-i-wish-we-had-200",
-      "event_at": "2026-11-23T17:09:38+00:00",
-      "movie_id": "",
-      "normalized_title": "David Fincher Says Netflix’s ‘Cliff Booth’ Movie Didn’t Cost $200 Million: “I Wish We Had 200”",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [
-        "tarantino",
-        "director"
-      ],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "movie",
-        "year"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "movie_url_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:485a55cf64f6",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:a4597a2cf5fb:20261123",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "True Crime Doc ‘A Deadly Affair: The Pamela Smart Story’ Coming to Netflix in December 2026",
-      "url": "https://www.whats-on-netflix.com/news/most-hated-woman-pamela-smart-netflix-documentary",
-      "source_url": "https://www.whats-on-netflix.com/news/most-hated-woman-pamela-smart-netflix-documentary",
-      "event_at": "2026-11-23T14:11:30+00:00",
-      "movie_id": "",
-      "normalized_title": "True Crime Doc ‘A Deadly Affair: The Pamela Smart Story’ Coming to Netflix in December 2026",
-      "release_year": "2026",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix",
-        "coming"
-      ],
-      "film_general": [
-        "screens",
-        "story",
-        "most",
-        "new"
-      ],
-      "source_signal": [
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:true-crime-doc-a-deadly-affair-the-pamela-smart-story-coming-to-netflix-in-december-2026:2026:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:fb1eb63a7652:20261123",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Why ‘Mindhunter’ Season 3 Never Happened: David Fincher Reveals What Netflix Asked For",
-      "url": "https://www.whats-on-netflix.com/news/why-mindhunter-season-3-didnt-happen",
-      "source_url": "https://www.whats-on-netflix.com/news/why-mindhunter-season-3-didnt-happen",
-      "event_at": "2026-11-23T12:21:18+00:00",
-      "movie_id": "",
-      "normalized_title": "Why ‘Mindhunter’ Season 3 Never Happened: David Fincher Reveals What Netflix Asked For",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [
-        "director"
-      ],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix"
-      ],
-      "platform": [
-        "netflix",
-        "show"
-      ],
-      "film_general": [
-        "anyone"
-      ],
-      "source_signal": [
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:c6c4b73c604e",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:7cf6153def16:20261123",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Original Showa-Era ‘Ultraman’ Films Heading to Netflix For First Time",
-      "url": "https://www.whats-on-netflix.com/news/classic-ultraman-movies-netflix-release-date-2026",
-      "source_url": "https://www.whats-on-netflix.com/news/classic-ultraman-movies-netflix-release-date-2026",
-      "event_at": "2026-11-23T12:05:03+00:00",
-      "movie_id": "",
-      "normalized_title": "Original Showa-Era ‘Ultraman’ Films Heading to Netflix For First Time",
-      "release_year": "2026",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "films",
-        "movies",
-        "time",
-        "two",
-        "first"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:original-showa-era-ultraman-films-heading-to-netflix-for-first-time:2026:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:08e80c482fd4:20261123",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Netflix’s Swedish Comedy Permafrost Arrives December 2026: Plot, Cast & Official Trailer",
-      "url": "https://www.whats-on-netflix.com/news/permafrost-netflix-december-2026-release-date",
-      "source_url": "https://www.whats-on-netflix.com/news/permafrost-netflix-december-2026-release-date",
-      "event_at": "2026-11-23T11:02:41+00:00",
-      "movie_id": "",
-      "normalized_title": "Netflix’s Swedish Comedy Permafrost Arrives December 2026: Plot, Cast & Official Trailer",
-      "release_year": "2026",
-      "country": "US",
-      "region": "US",
-      "market": "trailer",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [
-        "trailer"
-      ],
-      "director": [],
-      "actor": [
-        "cast"
-      ],
-      "award": [],
-      "studio": [
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "two"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:netflix-s-swedish-comedy-permafrost-arrives-december-2026-plot-cast-official-trailer:2026:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:489e5b496959:20261123",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘The Trust’: Sir Idris Elba and King Charles III Documentary Sets Netflix Release, Drops Trailer",
-      "url": "https://www.whats-on-netflix.com/news/the-trust-sir-idris-elba-and-king-charles-iii-documentary-sets-netflix-release-drops-trailer",
-      "source_url": "https://www.whats-on-netflix.com/news/the-trust-sir-idris-elba-and-king-charles-iii-documentary-sets-netflix-release-drops-trailer",
-      "event_at": "2026-11-23T08:45:56+00:00",
-      "movie_id": "",
-      "normalized_title": "‘The Trust’: Sir Idris Elba and King Charles III Documentary Sets Netflix Release, Drops Trailer",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "trailer",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [
-        "trailer"
-      ],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix",
-        "release"
-      ],
-      "platform": [
-        "netflix",
-        "release"
-      ],
-      "film_general": [
-        "first"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:db872c75237d",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:3db74e3c5e9a:20261123",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
     }
   ],
   "daily_review_items": [
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Netflix Unveils First Look and Details for Last Skydance Animated Feature ‘Eddie and the Beanstalk’",
+      "canonical_key": "movie_source:what-s-on-netflix:ba2b00a5859a",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Netflix Unveils First Look and Details for Last Skydance Animated Feature ‘Eddie and the Beanstalk’",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Roald Dahl’s ‘Tales of the Unexpected’ Series with Nicola Coughlan Officially Wraps Filming for Netflix",
+      "canonical_key": "movie_source:what-s-on-netflix:8d623c73c354",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Roald Dahl’s ‘Tales of the Unexpected’ Series with Nicola Coughlan Officially Wraps Filming for Netflix",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘The Countess of Monte Cristo’: Netflix Release Date, Cast & Everything We Know About the French Revenge Drama",
+      "canonical_key": "movie_source:what-s-on-netflix:b5e453555fd7",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘The Countess of Monte Cristo’: Netflix Release Date, Cast & Everything We Know About the French Revenge Drama",
+      "canonical_key_status": "source_proxy"
+    },
     {
       "reason": "missing_required_fields",
       "event_model": "release_calendar",
@@ -5615,57 +5775,6 @@
       "source": "What's on Netflix",
       "title": "‘The Hunting Wives’ Drops Both Seasons as Netflix UK Adds 36 New Movies and Shows",
       "canonical_key": "movie_source:what-s-on-netflix:3b0b63cdad18",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘The Hunting Wives’ Drops Both Seasons as Netflix UK Adds 36 New Movies and Shows",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘The Hunchback, Soul of Paris’ Review: Netflix’s Victor Hugo Reimagining Is a Cathedral of Tedium",
-      "canonical_key": "movie_source:what-s-on-netflix:60b64483a93d",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘The Hunchback, Soul of Paris’ Review: Netflix’s Victor Hugo Reimagining Is a Cathedral of Tedium",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Netflix Lands Streaming Debut of Ultraman 60th Anniversary Doc ‘The Origin of Ultraman’",
-      "canonical_key": "movie_source:what-s-on-netflix:fa45da2eb5a2",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Netflix Lands Streaming Debut of Ultraman 60th Anniversary Doc ‘The Origin of Ultraman’",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Every Board Game Adaptation In The Works at Netflix",
-      "canonical_key": "movie_source:what-s-on-netflix:c776ac962842",
       "required_field_gaps": [
         "release_year"
       ]
