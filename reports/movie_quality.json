@@ -1,13 +1,13 @@
 {
   "category": "movie",
-  "generated_at": "2026-12-07T18:37:07.986800+00:00",
+  "generated_at": "2026-12-08T17:47:51.066892+00:00",
   "scope_note": "MovieRadar separates box-office, reservation, OTT ranking, and release-calendar evidence from broad entertainment feeds. Broad feeds require movie-specific URL, text, or entity evidence before they enter reports.",
   "summary": {
     "total_sources": 12,
     "enabled_sources": 10,
     "tracked_sources": 3,
-    "fresh_sources": 1,
-    "stale_sources": 1,
+    "fresh_sources": 2,
+    "stale_sources": 0,
     "missing_sources": 1,
     "missing_event_sources": 0,
     "unknown_event_date_sources": 0,
@@ -17,21 +17,21 @@
     "reservation_ranking_events": 0,
     "box_office_events": 1,
     "ott_ranking_events": 0,
-    "release_calendar_events": 83,
-    "movie_signal_event_count": 84,
+    "release_calendar_events": 88,
+    "movie_signal_event_count": 89,
     "official_or_operational_event_count": 0,
     "news_proxy_event_count": 0,
-    "complete_canonical_key_count": 43,
-    "proxy_canonical_key_count": 41,
+    "complete_canonical_key_count": 49,
+    "proxy_canonical_key_count": 40,
     "missing_canonical_key_count": 0,
     "movie_id_present_count": 0,
-    "normalized_title_present_count": 84,
-    "release_year_present_count": 43,
-    "rank_present_count": 0,
+    "normalized_title_present_count": 89,
+    "release_year_present_count": 49,
+    "rank_present_count": 1,
     "gross_present_count": 0,
-    "platform_present_count": 78,
-    "event_required_field_gap_count": 44,
-    "tracked_source_gap_count": 2,
+    "platform_present_count": 83,
+    "event_required_field_gap_count": 43,
+    "tracked_source_gap_count": 1,
     "missing_event_model_count": 2,
     "source_backlog_candidate_count": 4,
     "daily_review_item_count": 50
@@ -76,7 +76,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 61,
+      "article_count": 60,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -100,7 +100,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 85,
+      "article_count": 84,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -148,7 +148,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 44,
+      "article_count": 49,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -173,7 +173,7 @@
       "event_model": "editorial_coverage",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 81,
+      "article_count": 92,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -198,12 +198,12 @@
       "event_model": "release_calendar",
       "freshness_sla_days": 14.0,
       "status": "fresh",
-      "article_count": 83,
-      "event_count": 83,
-      "latest_event_at": "2026-12-07T18:20:01+00:00",
-      "age_days": 0.01,
-      "latest_title": "Netflix Lands 32 Golden Globe Nominations as ‘La Bola Negra’ and ‘Beef’ Lead 2027 List",
-      "latest_url": "https://www.whats-on-netflix.com/news/netflix-golden-globe-nominations-2027-list",
+      "article_count": 88,
+      "event_count": 88,
+      "latest_event_at": "2026-12-08T16:33:35+00:00",
+      "age_days": 0.05,
+      "latest_title": "Netflix Sets January 2027 Premiere Date for Thriller Series ‘Poser’ with First Look & Trailer",
+      "latest_url": "https://www.whats-on-netflix.com/news/poser-netflix-thriller-january-2027-release-date",
       "latest_source_signal": [
         "movie_text_context",
         "ott_release",
@@ -275,11 +275,11 @@
       "tracked": true,
       "event_model": "box_office",
       "freshness_sla_days": 1.0,
-      "status": "stale",
+      "status": "fresh",
       "article_count": 1,
       "event_count": 1,
-      "latest_event_at": "2026-12-04T14:24:21.667406+00:00",
-      "age_days": 3.18,
+      "latest_event_at": "2026-12-08T17:47:47.023602+00:00",
+      "age_days": 0.0,
       "latest_title": "Home - Box Office Mojo",
       "latest_url": "https://www.boxofficemojo.com/",
       "latest_source_signal": [
@@ -336,6 +336,730 @@
     }
   ],
   "events": [
+    {
+      "source": "Box Office Mojo",
+      "source_type": "javascript",
+      "trust_tier": "T2_institutional",
+      "content_type": "boxoffice",
+      "collection_tier": "C2_js",
+      "producer_role": "market_data",
+      "info_purpose": [
+        "box_office"
+      ],
+      "event_model": "box_office",
+      "title": "Home - Box Office Mojo",
+      "url": "https://www.boxofficemojo.com/",
+      "source_url": "https://www.boxofficemojo.com/",
+      "event_at": "2026-12-08T17:47:47.023602+00:00",
+      "movie_id": "",
+      "normalized_title": "Home - Box Office Mojo",
+      "release_year": "2026",
+      "country": "US",
+      "region": "US",
+      "market": "box office",
+      "rank": null,
+      "gross": null,
+      "platform_name": "release",
+      "release_date": "",
+      "box_office": [
+        "box office"
+      ],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "release"
+      ],
+      "platform": [
+        "release"
+      ],
+      "film_general": [
+        "movie",
+        "story",
+        "time",
+        "top",
+        "new",
+        "latest",
+        "here",
+        "this"
+      ],
+      "source_signal": [
+        "box_office",
+        "boxoffice",
+        "movie_text_context",
+        "official_movie_data"
+      ],
+      "canonical_key": "movie:home-box-office-mojo:2026:us",
+      "canonical_key_status": "complete",
+      "event_key": "box_office:907d712300a5:20261208",
+      "required_field_proxy": {
+        "movie_id": false,
+        "rank": false,
+        "gross": false,
+        "market": true
+      },
+      "required_field_gaps": [
+        "movie_id",
+        "rank",
+        "gross"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Netflix Sets January 2027 Premiere Date for Thriller Series ‘Poser’ with First Look & Trailer",
+      "url": "https://www.whats-on-netflix.com/news/poser-netflix-thriller-january-2027-release-date",
+      "source_url": "https://www.whats-on-netflix.com/news/poser-netflix-thriller-january-2027-release-date",
+      "event_at": "2026-12-08T16:33:35+00:00",
+      "movie_id": "",
+      "normalized_title": "Netflix Sets January 2027 Premiere Date for Thriller Series ‘Poser’ with First Look & Trailer",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "premiere",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [
+        "premiere",
+        "trailer"
+      ],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "series",
+        "premiere"
+      ],
+      "film_general": [
+        "first"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:netflix-sets-january-2027-premiere-date-for-thriller-series-poser-with-first-look-trailer:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:e56a31a7e28d:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "One Piece and Sesame Street Lead Netflix’s 56 Nominations at the 2027 Children & Family Emmys",
+      "url": "https://www.whats-on-netflix.com/news/netflix-emmy-nominations-full-list-2027",
+      "source_url": "https://www.whats-on-netflix.com/news/netflix-emmy-nominations-full-list-2027",
+      "event_at": "2026-12-08T16:22:18+00:00",
+      "movie_id": "",
+      "normalized_title": "One Piece and Sesame Street Lead Netflix’s 56 Nominations at the 2027 Children & Family Emmys",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "series"
+      ],
+      "film_general": [
+        "movie",
+        "one",
+        "here"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:one-piece-and-sesame-street-lead-netflix-s-56-nominations-at-the-2027-children-family-emmys:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:6111734dd584:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Three ‘Puella Magi Madoka Magica’ Anime Films Hit Netflix in January 2027",
+      "url": "https://www.whats-on-netflix.com/news/anime/puella-magi-madoka-magica-movies-netflix-release-date",
+      "source_url": "https://www.whats-on-netflix.com/news/anime/puella-magi-madoka-magica-movies-netflix-release-date",
+      "event_at": "2026-12-08T15:53:19+00:00",
+      "movie_id": "",
+      "normalized_title": "Three ‘Puella Magi Madoka Magica’ Anime Films Hit Netflix in January 2027",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "blockbuster",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [
+        "blockbuster"
+      ],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "releases"
+      ],
+      "film_general": [
+        "films",
+        "cinematic",
+        "year",
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:three-puella-magi-madoka-magica-anime-films-hit-netflix-in-january-2027:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:c5a2ae37c891:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Vampire Survivors’ and ‘Pop Culture Jeopardy!’ Are Netflix’s Next Game Releases",
+      "url": "https://www.whats-on-netflix.com/news/netflix-games/vampire-survivors-pop-culture-jeopardy-netflix-release-dates",
+      "source_url": "https://www.whats-on-netflix.com/news/netflix-games/vampire-survivors-pop-culture-jeopardy-netflix-release-dates",
+      "event_at": "2026-12-08T15:47:27+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Vampire Survivors’ and ‘Pop Culture Jeopardy!’ Are Netflix’s Next Game Releases",
+      "release_year": "2024",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [
+        "bafta"
+      ],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "releases"
+      ],
+      "film_general": [
+        "new"
+      ],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:vampire-survivors-and-pop-culture-jeopardy-are-netflix-s-next-game-releases:2024:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:b71e4171e7f3:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Millie Bobby Brown’s New Netflix Rom-Com ‘Just Picture It’ Sets January 2027 Release Date",
+      "url": "https://www.whats-on-netflix.com/news/millie-bobby-brown-just-picture-it-netflix-january-2027-release-date",
+      "source_url": "https://www.whats-on-netflix.com/news/millie-bobby-brown-just-picture-it-netflix-january-2027-release-date",
+      "event_at": "2026-12-08T15:37:25+00:00",
+      "movie_id": "",
+      "normalized_title": "Millie Bobby Brown’s New Netflix Rom-Com ‘Just Picture It’ Sets January 2027 Release Date",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix",
+        "release"
+      ],
+      "platform": [
+        "netflix",
+        "release"
+      ],
+      "film_general": [
+        "time",
+        "new",
+        "just"
+      ],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:millie-bobby-brown-s-new-netflix-rom-com-just-picture-it-sets-january-2027-release-date:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:777343696d93:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Blue Eye Samurai’ Season 2 Cast Adds Eight More To Cast Including Alfred Molina, Simu Liu and Charlie Cox",
+      "url": "https://www.whats-on-netflix.com/news/blue-eye-samurai-season-2-new-cast-trailer-first-looks",
+      "source_url": "https://www.whats-on-netflix.com/news/blue-eye-samurai-season-2-new-cast-trailer-first-looks",
+      "event_at": "2026-12-08T14:00:05+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Blue Eye Samurai’ Season 2 Cast Adds Eight More To Cast Including Alfred Molina, Simu Liu and Charlie Cox",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "trailer",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [
+        "trailer"
+      ],
+      "director": [],
+      "actor": [
+        "cast"
+      ],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "series"
+      ],
+      "film_general": [
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:49275e3f1d9c",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:f44bad784f4a:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Sofia Franklyn to Produce Netflix Film Adaptation of Her Bestselling Memoir ‘Daddy Issues’",
+      "url": "https://www.whats-on-netflix.com/news/daddy-issues-sofia-franklyn-movie-netflix-deal",
+      "source_url": "https://www.whats-on-netflix.com/news/daddy-issues-sofia-franklyn-movie-netflix-deal",
+      "event_at": "2026-12-08T13:20:53+00:00",
+      "movie_id": "",
+      "normalized_title": "Sofia Franklyn to Produce Netflix Film Adaptation of Her Bestselling Memoir ‘Daddy Issues’",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": 1,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "film",
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "movie_url_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:aca40ee0722c",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:9bee479f894f:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "What’s Leaving Netflix in January 2027",
+      "url": "https://www.whats-on-netflix.com/leaving-soon/whats-leaving-netflix-in-january-2027",
+      "source_url": "https://www.whats-on-netflix.com/leaving-soon/whats-leaving-netflix-in-january-2027",
+      "event_at": "2026-12-08T12:14:57+00:00",
+      "movie_id": "",
+      "normalized_title": "What’s Leaving Netflix in January 2027",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "netflix"
+      ],
+      "platform": [
+        "netflix",
+        "series"
+      ],
+      "film_general": [
+        "movie"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:what-s-leaving-netflix-in-january-2027:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:bbae8dcb8849:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘Love Bait’ Netflix K-Drama: Everything We Know About the Upcoming Romance Thriller",
+      "url": "https://www.whats-on-netflix.com/news/k-dramas/woo-do-hwan-chae-soo-bin-netflix-romance-thriller-love-bait",
+      "source_url": "https://www.whats-on-netflix.com/news/k-dramas/woo-do-hwan-chae-soo-bin-netflix-romance-thriller-love-bait",
+      "event_at": "2026-12-08T09:56:22+00:00",
+      "movie_id": "",
+      "normalized_title": "‘Love Bait’ Netflix K-Drama: Everything We Know About the Upcoming Romance Thriller",
+      "release_year": "2027",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "new"
+      ],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie:love-bait-netflix-k-drama-everything-we-know-about-the-upcoming-romance-thriller:2027:us",
+      "canonical_key_status": "complete",
+      "event_key": "release_calendar:5c66699ff2ac:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": true,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": []
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "‘The Body’ Season 2 Casting Hasn’t Started, Says Casting Director, as Liza Soberano Rumor Goes Viral",
+      "url": "https://www.whats-on-netflix.com/news/the-body-season-2-writers-casting-scam-update",
+      "source_url": "https://www.whats-on-netflix.com/news/the-body-season-2-writers-casting-scam-update",
+      "event_at": "2026-12-08T00:23:38+00:00",
+      "movie_id": "",
+      "normalized_title": "‘The Body’ Season 2 Casting Hasn’t Started, Says Casting Director, as Liza Soberano Rumor Goes Viral",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "show",
+      "release_date": "",
+      "box_office": [],
+      "director": [
+        "director"
+      ],
+      "actor": [],
+      "award": [],
+      "studio": [],
+      "platform": [
+        "show"
+      ],
+      "film_general": [],
+      "source_signal": [
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:cb5f9a389ca8",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:bebef02701e3:20261208",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "source": "What's on Netflix",
+      "source_type": "rss",
+      "trust_tier": "T2_institutional",
+      "content_type": "release_calendar",
+      "collection_tier": "C1_rss",
+      "producer_role": "platform_media",
+      "info_purpose": [
+        "ott_release",
+        "release_calendar"
+      ],
+      "event_model": "release_calendar",
+      "title": "Zac Efron and Michelle Randolph to Lead Netflix Rom-Com ‘Winter Games’",
+      "url": "https://www.whats-on-netflix.com/news/zac-efron-michelle-randolph-winter-games-netflix-cast",
+      "source_url": "https://www.whats-on-netflix.com/news/zac-efron-michelle-randolph-winter-games-netflix-cast",
+      "event_at": "2026-12-07T19:35:37+00:00",
+      "movie_id": "",
+      "normalized_title": "Zac Efron and Michelle Randolph to Lead Netflix Rom-Com ‘Winter Games’",
+      "release_year": "",
+      "country": "US",
+      "region": "US",
+      "market": "US",
+      "rank": null,
+      "gross": null,
+      "platform_name": "netflix",
+      "release_date": "",
+      "box_office": [],
+      "director": [],
+      "actor": [],
+      "award": [],
+      "studio": [
+        "new",
+        "netflix"
+      ],
+      "platform": [
+        "netflix"
+      ],
+      "film_general": [
+        "film",
+        "new"
+      ],
+      "source_signal": [
+        "movie_text_context",
+        "ott_release",
+        "ott_release_context",
+        "release_calendar"
+      ],
+      "canonical_key": "movie_source:what-s-on-netflix:15c0123b0943",
+      "canonical_key_status": "source_proxy",
+      "event_key": "release_calendar:eff80ec55beb:20261207",
+      "required_field_proxy": {
+        "title": true,
+        "release_year": false,
+        "country": true,
+        "source_url": true
+      },
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
     {
       "source": "What's on Netflix",
       "source_type": "rss",
@@ -1108,74 +1832,6 @@
       },
       "required_field_gaps": [
         "release_year"
-      ]
-    },
-    {
-      "source": "Box Office Mojo",
-      "source_type": "javascript",
-      "trust_tier": "T2_institutional",
-      "content_type": "boxoffice",
-      "collection_tier": "C2_js",
-      "producer_role": "market_data",
-      "info_purpose": [
-        "box_office"
-      ],
-      "event_model": "box_office",
-      "title": "Home - Box Office Mojo",
-      "url": "https://www.boxofficemojo.com/",
-      "source_url": "https://www.boxofficemojo.com/",
-      "event_at": "2026-12-04T14:24:21.667406+00:00",
-      "movie_id": "",
-      "normalized_title": "Home - Box Office Mojo",
-      "release_year": "2026",
-      "country": "US",
-      "region": "US",
-      "market": "box office",
-      "rank": null,
-      "gross": null,
-      "platform_name": "release",
-      "release_date": "",
-      "box_office": [
-        "box office"
-      ],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "release"
-      ],
-      "platform": [
-        "release"
-      ],
-      "film_general": [
-        "movie",
-        "story",
-        "time",
-        "top",
-        "new",
-        "latest",
-        "here"
-      ],
-      "source_signal": [
-        "box_office",
-        "boxoffice",
-        "movie_text_context",
-        "official_movie_data"
-      ],
-      "canonical_key": "movie:home-box-office-mojo:2026:us",
-      "canonical_key_status": "complete",
-      "event_key": "box_office:907d712300a5:20261204",
-      "required_field_proxy": {
-        "movie_id": false,
-        "rank": false,
-        "gross": false,
-        "market": true
-      },
-      "required_field_gaps": [
-        "movie_id",
-        "rank",
-        "gross"
       ]
     },
     {
@@ -2431,63 +3087,6 @@
       "canonical_key": "movie:netflix-s-ya-series-sunshine-girls-gets-trailer-first-looks-ahead-of-december-15-release:2026:us",
       "canonical_key_status": "complete",
       "event_key": "release_calendar:7c1d03f6799a:20261201",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": true,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": []
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "What’s Leaving Netflix in January 2027",
-      "url": "https://www.whats-on-netflix.com/leaving-soon/whats-leaving-netflix-in-january-2027",
-      "source_url": "https://www.whats-on-netflix.com/leaving-soon/whats-leaving-netflix-in-january-2027",
-      "event_at": "2026-12-01T15:49:57+00:00",
-      "movie_id": "",
-      "normalized_title": "What’s Leaving Netflix in January 2027",
-      "release_year": "2027",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix"
-      ],
-      "platform": [
-        "netflix",
-        "series"
-      ],
-      "film_general": [
-        "movie"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie:what-s-leaving-netflix-in-january-2027:2027:us",
-      "canonical_key_status": "complete",
-      "event_key": "release_calendar:bbae8dcb8849:20261201",
       "required_field_proxy": {
         "title": true,
         "release_year": true,
@@ -5030,325 +5629,89 @@
       "required_field_gaps": [
         "release_year"
       ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "“I Didn’t Kill My Baby”: Netflix Drops First Trailer for Melissa McCarthy’s JonBenét Ramsey Series",
-      "url": "https://www.whats-on-netflix.com/news/the-murder-of-jonbenet-ramsey-first-looks-trailer",
-      "source_url": "https://www.whats-on-netflix.com/news/the-murder-of-jonbenet-ramsey-first-looks-trailer",
-      "event_at": "2026-11-24T15:00:14+00:00",
-      "movie_id": "",
-      "normalized_title": "“I Didn’t Kill My Baby”: Netflix Drops First Trailer for Melissa McCarthy’s JonBenét Ramsey Series",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "trailer",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [
-        "trailer"
-      ],
-      "director": [],
-      "actor": [
-        "starring"
-      ],
-      "award": [],
-      "studio": [
-        "paramount",
-        "netflix",
-        "release"
-      ],
-      "platform": [
-        "netflix",
-        "series",
-        "release"
-      ],
-      "film_general": [
-        "years",
-        "two",
-        "first",
-        "my"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:96b466bb144b",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:295d356175f2:20261124",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "BBC and Netflix Team Up to Bring CBeebies to Netflix Worldwide Starting With New Hub in UK",
-      "url": "https://www.whats-on-netflix.com/news/bbc-netflix-cbeebies-global-deal-explained",
-      "source_url": "https://www.whats-on-netflix.com/news/bbc-netflix-cbeebies-global-deal-explained",
-      "event_at": "2026-11-24T13:00:24+00:00",
-      "movie_id": "",
-      "normalized_title": "BBC and Netflix Team Up to Bring CBeebies to Netflix Worldwide Starting With New Hub in UK",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "new",
-        "netflix"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "see",
-        "new",
-        "this"
-      ],
-      "source_signal": [
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:4ec9169cbe46",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:7befb61ab252:20261124",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "Guillermo del Toro Spent 50 Years Planning His Netflix ‘Frankenstein’ Epic: “I’m Happy It Didn’t Happen Back Then”",
-      "url": "https://www.whats-on-netflix.com/news/guillermo-del-toro-frankenstein-netflix-influences",
-      "source_url": "https://www.whats-on-netflix.com/news/guillermo-del-toro-frankenstein-netflix-influences",
-      "event_at": "2026-11-24T11:11:30+00:00",
-      "movie_id": "",
-      "normalized_title": "Guillermo del Toro Spent 50 Years Planning His Netflix ‘Frankenstein’ Epic: “I’m Happy It Didn’t Happen Back Then”",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [
-        "actor"
-      ],
-      "award": [],
-      "studio": [
-        "netflix",
-        "release"
-      ],
-      "platform": [
-        "netflix",
-        "release"
-      ],
-      "film_general": [
-        "year",
-        "years"
-      ],
-      "source_signal": [
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:cdd266010c3c",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:551c21d370cb:20261124",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘Elite Force’ Renewed at Netflix for Season 2: Filming Begins on French Action Hit",
-      "url": "https://www.whats-on-netflix.com/news/elite-force-season-2-confirmed-filming-begins-on-netflixs-global-french-action-hit",
-      "source_url": "https://www.whats-on-netflix.com/news/elite-force-season-2-confirmed-filming-begins-on-netflixs-global-french-action-hit",
-      "event_at": "2026-11-24T10:15:50+00:00",
-      "movie_id": "",
-      "normalized_title": "‘Elite Force’ Renewed at Netflix for Season 2: Filming Begins on French Action Hit",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "US",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [],
-      "director": [],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix",
-        "production"
-      ],
-      "platform": [
-        "netflix"
-      ],
-      "film_general": [
-        "now"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:adc11f13a201",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:04b98c65e8c1:20261124",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "source": "What's on Netflix",
-      "source_type": "rss",
-      "trust_tier": "T2_institutional",
-      "content_type": "release_calendar",
-      "collection_tier": "C1_rss",
-      "producer_role": "platform_media",
-      "info_purpose": [
-        "ott_release",
-        "release_calendar"
-      ],
-      "event_model": "release_calendar",
-      "title": "‘The Further Mis-Adventures of Cliff Booth’ European Premiere: Ted Sarandos Calls David Fincher “Our Greatest Living Director”",
-      "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-european-premiere",
-      "source_url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-european-premiere",
-      "event_at": "2026-11-24T01:04:21+00:00",
-      "movie_id": "",
-      "normalized_title": "‘The Further Mis-Adventures of Cliff Booth’ European Premiere: Ted Sarandos Calls David Fincher “Our Greatest Living Director”",
-      "release_year": "",
-      "country": "US",
-      "region": "US",
-      "market": "imax",
-      "rank": null,
-      "gross": null,
-      "platform_name": "netflix",
-      "release_date": "",
-      "box_office": [
-        "imax",
-        "premiere"
-      ],
-      "director": [
-        "director"
-      ],
-      "actor": [],
-      "award": [],
-      "studio": [
-        "netflix"
-      ],
-      "platform": [
-        "netflix",
-        "premiere"
-      ],
-      "film_general": [
-        "movie",
-        "year",
-        "here"
-      ],
-      "source_signal": [
-        "movie_text_context",
-        "ott_release",
-        "ott_release_context",
-        "release_calendar"
-      ],
-      "canonical_key": "movie_source:what-s-on-netflix:c4e99b359b68",
-      "canonical_key_status": "source_proxy",
-      "event_key": "release_calendar:f878f5f2f4c0:20261124",
-      "required_field_proxy": {
-        "title": true,
-        "release_year": false,
-        "country": true,
-        "source_url": true
-      },
-      "required_field_gaps": [
-        "release_year"
-      ]
     }
   ],
   "daily_review_items": [
+    {
+      "reason": "missing_required_fields",
+      "event_model": "box_office",
+      "source": "Box Office Mojo",
+      "title": "Home - Box Office Mojo",
+      "canonical_key": "movie:home-box-office-mojo:2026:us",
+      "required_field_gaps": [
+        "movie_id",
+        "rank",
+        "gross"
+      ]
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘Blue Eye Samurai’ Season 2 Cast Adds Eight More To Cast Including Alfred Molina, Simu Liu and Charlie Cox",
+      "canonical_key": "movie_source:what-s-on-netflix:49275e3f1d9c",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘Blue Eye Samurai’ Season 2 Cast Adds Eight More To Cast Including Alfred Molina, Simu Liu and Charlie Cox",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Sofia Franklyn to Produce Netflix Film Adaptation of Her Bestselling Memoir ‘Daddy Issues’",
+      "canonical_key": "movie_source:what-s-on-netflix:aca40ee0722c",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Sofia Franklyn to Produce Netflix Film Adaptation of Her Bestselling Memoir ‘Daddy Issues’",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘The Body’ Season 2 Casting Hasn’t Started, Says Casting Director, as Liza Soberano Rumor Goes Viral",
+      "canonical_key": "movie_source:what-s-on-netflix:cb5f9a389ca8",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "‘The Body’ Season 2 Casting Hasn’t Started, Says Casting Director, as Liza Soberano Rumor Goes Viral",
+      "canonical_key_status": "source_proxy"
+    },
+    {
+      "reason": "missing_required_fields",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Zac Efron and Michelle Randolph to Lead Netflix Rom-Com ‘Winter Games’",
+      "canonical_key": "movie_source:what-s-on-netflix:15c0123b0943",
+      "required_field_gaps": [
+        "release_year"
+      ]
+    },
+    {
+      "reason": "proxy_canonical_key",
+      "event_model": "release_calendar",
+      "source": "What's on Netflix",
+      "title": "Zac Efron and Michelle Randolph to Lead Netflix Rom-Com ‘Winter Games’",
+      "canonical_key_status": "source_proxy"
+    },
     {
       "reason": "missing_required_fields",
       "event_model": "release_calendar",
@@ -5467,18 +5830,6 @@
       "source": "What's on Netflix",
       "title": "Cinematographer Gris Jordana Details the “Visceral” Old-School 35mm Look of Netflix’s ‘La Bola Negra’",
       "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "box_office",
-      "source": "Box Office Mojo",
-      "title": "Home - Box Office Mojo",
-      "canonical_key": "movie:home-box-office-mojo:2026:us",
-      "required_field_gaps": [
-        "movie_id",
-        "rank",
-        "gross"
-      ]
     },
     {
       "reason": "missing_required_fields",
@@ -5707,74 +6058,6 @@
       "source": "What's on Netflix",
       "title": "‘Spider-Man: Brand New Day’ Hits No. 1 on Netflix in Nearly 40 Countries; No US Release Yet",
       "canonical_key": "movie_source:what-s-on-netflix:f72a70407bc9",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘Spider-Man: Brand New Day’ Hits No. 1 on Netflix in Nearly 40 Countries; No US Release Yet",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "First Look at Naomi Watts Filming ‘The Watcher’ Season 2 in New York City",
-      "canonical_key": "movie_source:what-s-on-netflix:f141d5090d93",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "First Look at Naomi Watts Filming ‘The Watcher’ Season 2 in New York City",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "“You Don’t Need to Fight the Format”: ‘La Bola Negra’ Cinematographer Gris Jordana on Shooting Netflix’s Oscar Contender on 35mm",
-      "canonical_key": "movie_source:what-s-on-netflix:f59c1f239a52",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "“You Don’t Need to Fight the Format”: ‘La Bola Negra’ Cinematographer Gris Jordana on Shooting Netflix’s Oscar Contender on 35mm",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Netflix’s ‘Solo Leveling’ Live-Action Series Replaces Co-Director Mid-Production",
-      "canonical_key": "movie_source:what-s-on-netflix:a9b2afa722ae",
-      "required_field_gaps": [
-        "release_year"
-      ]
-    },
-    {
-      "reason": "proxy_canonical_key",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "Netflix’s ‘Solo Leveling’ Live-Action Series Replaces Co-Director Mid-Production",
-      "canonical_key_status": "source_proxy"
-    },
-    {
-      "reason": "missing_required_fields",
-      "event_model": "release_calendar",
-      "source": "What's on Netflix",
-      "title": "‘The Hunting Wives’ Drops Both Seasons as Netflix UK Adds 36 New Movies and Shows",
-      "canonical_key": "movie_source:what-s-on-netflix:3b0b63cdad18",
       "required_field_gaps": [
         "release_year"
       ]
